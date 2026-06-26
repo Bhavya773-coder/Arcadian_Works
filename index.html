@@ -3,26 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arcadian Works Pvt Ltd — Compute. Build. Scale.</title>
+<title>Arcadian Works — Intelligence. Insight. Innovation.</title>
 
 <!-- Primary SEO -->
-<meta name="description" content="Arcadian Works Pvt Ltd — GPU compute infrastructure for AI builders in India. Access 20x RTX 3090 cluster, 480GB VRAM. Fine-tune LLMs, train models, and scale your AI projects.">
-<meta name="keywords" content="GPU compute India, AI infrastructure India, RTX 3090 cluster, GPU rental India, LLM fine-tuning, AI cloud India, GPU server India, deep learning compute, Arcadian Works">
-<meta name="author" content="Arcadian Works Pvt Ltd">
+<meta name="description" content="Arcadian Works — Intelligence-driven products, platforms, and experiences designed to help people navigate uncertainty with greater clarity, confidence, and insight.">
+<meta name="keywords" content="intelligence, innovation, decision-making, insight, Arcadian Works, AI, forecasting, digital experiences, human-centered intelligence">
+<meta name="author" content="Arcadian Works">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://arcadianworks.com/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arcadianworks.com/">
-<meta property="og:title" content="Arcadian Works — GPU Compute Infrastructure for AI Builders">
-<meta property="og:description" content="Access India's premier on-premise GPU cluster. 20x RTX 3090, 480GB VRAM, 209,920 CUDA cores. Fine-tune LLMs, train models, build at scale.">
-<meta property="og:site_name" content="Arcadian Works Pvt Ltd">
+<meta property="og:title" content="Arcadian Works — Intelligence. Insight. Innovation.">
+<meta property="og:description" content="Helping individuals and organizations make better decisions through intelligence, insight, and innovation. Navigate uncertainty with clarity.">
+<meta property="og:site_name" content="Arcadian Works">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Arcadian Works — Compute. Build. Scale.">
-<meta name="twitter:description" content="GPU compute infrastructure for India's AI builders. 20x RTX 3090 on-premise cluster. Get early access today.">
+<meta name="twitter:title" content="Arcadian Works — Intelligence. Insight. Innovation.">
+<meta name="twitter:description" content="Intelligence-driven products and platforms to help you navigate uncertainty with clarity and confidence.">
 <meta name="twitter:site" content="@arcadianworks">
 
 <!-- Schema.org Structured Data -->
@@ -30,17 +30,13 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Arcadian Works Pvt Ltd",
+  "name": "Arcadian Works",
   "url": "https://arcadianworks.com",
-  "description": "GPU compute infrastructure and learning ecosystem for AI builders in India. On-premise cluster of 20x RTX 3090 GPUs with 480GB VRAM.",
+  "description": "An intelligence and innovation company building products, platforms, and experiences to help people navigate uncertainty with clarity, confidence, and insight.",
   "email": "hello@arcadianworks.com",
   "foundingLocation": {
     "@type": "Place",
     "addressCountry": "IN"
-  },
-  "offers": {
-    "@type": "Offer",
-    "description": "GPU Compute Access — RTX 3090 cluster for AI/ML workloads"
   }
 }
 </script>
@@ -177,7 +173,7 @@
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding: 120px 60px 80px;
+    padding: 100px 60px 60px;
     overflow: hidden;
   }
 
@@ -198,7 +194,7 @@
     color: var(--green);
     border: 1px solid var(--border);
     padding: 7px 14px;
-    margin-bottom: 32px;
+    margin-bottom: 20px;
     opacity: 0;
     animation: fadeUp 0.8s ease 0.2s forwards;
   }
@@ -232,7 +228,7 @@
     font-weight: 400;
     line-height: 1.7;
     color: var(--muted);
-    margin-top: 28px;
+    margin-top: 20px;
     max-width: 520px;
     opacity: 0;
     animation: fadeUp 0.9s ease 0.6s forwards;
@@ -242,7 +238,7 @@
     display: flex;
     align-items: center;
     gap: 24px;
-    margin-top: 44px;
+    margin-top: 32px;
     opacity: 0;
     animation: fadeUp 0.9s ease 0.8s forwards;
   }
@@ -280,7 +276,7 @@
   }
   .btn-ghost:hover { color: var(--white); border-color: rgba(0,255,135,0.4); }
 
-  /* GPU VISUALIZATION */
+  /* HERO VISUALIZATION */
   .gpu-viz {
     position: absolute;
     right: 60px;
@@ -291,18 +287,14 @@
     animation: fadeIn 1.2s ease 1s forwards;
   }
 
-  .gpu-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+  .viz-inner {
     padding: 24px;
     border: 1px solid var(--border);
     background: rgba(0,255,135,0.02);
     position: relative;
   }
 
-  .gpu-grid::before {
-    content: 'CLUSTER — 20× RTX 3090';
+  .viz-label {
     position: absolute;
     top: -11px; left: 20px;
     font-family: var(--mono);
@@ -313,7 +305,13 @@
     padding: 0 8px;
   }
 
-  .gpu-node {
+  .viz-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .viz-node {
     width: 64px;
     height: 38px;
     border: 1px solid rgba(0,255,135,0.2);
@@ -322,10 +320,17 @@
     overflow: hidden;
     cursor: default;
     transition: border-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 7px;
+    color: var(--green-dim);
+    letter-spacing: 1px;
   }
-  .gpu-node:hover { border-color: var(--green); }
+  .viz-node:hover { border-color: var(--green); }
 
-  .gpu-node::after {
+  .viz-node::after {
     content: '';
     position: absolute;
     inset: 0;
@@ -333,28 +338,12 @@
     opacity: 0;
     transition: opacity 0.3s;
   }
-  .gpu-node:hover::after { opacity: 1; }
+  .viz-node:hover::after { opacity: 1; }
 
-  .gpu-node .load-bar {
-    position: absolute;
-    bottom: 0; left: 0;
-    height: 3px;
-    background: var(--green);
-    transition: width 1s ease;
+  .viz-node .node-icon {
+    font-size: 14px;
+    z-index: 1;
   }
-
-  .gpu-node .node-id {
-    position: absolute;
-    top: 4px; left: 5px;
-    font-family: var(--mono);
-    font-size: 7px;
-    color: var(--green-dim);
-    letter-spacing: 1px;
-  }
-
-  .gpu-node.offline { border-color: rgba(255,184,0,0.2); }
-  .gpu-node.offline .load-bar { background: var(--amber); }
-  .gpu-node.offline .node-id { color: rgba(255,184,0,0.5); }
 
   .cluster-stats {
     display: flex;
@@ -954,7 +943,7 @@
   @media (max-width: 900px) {
     nav { padding: 16px 24px; }
     .nav-links { display: none; }
-    .gpu-viz { display: none; }
+    #heroViz { display: none; }
     .section-inner { padding: 70px 24px; }
     .split-layout { grid-template-columns: 1fr; gap: 48px; }
     .cards-grid { grid-template-columns: 1fr; }
@@ -1106,17 +1095,17 @@
     <svg viewBox="0 0 290 30" xmlns="http://www.w3.org/2000/svg" style="height:18px;width:auto;overflow:visible;display:block">
       <text y="26" font-family="Barlow,sans-serif" font-weight="800" font-size="28" fill="white" letter-spacing="1">ARCADIAN</text>
     </svg>
-    <span class="logo-sub">WORKS · PVT LTD</span>
+    <span class="logo-sub">WORKS</span>
   </div>
 </a>
   <ul class="nav-links">
-    <li><a href="#problem">The Problem</a></li>
-    <li><a href="#infrastructure">Infrastructure</a></li>
+    <li><a href="#problem">The Challenge</a></li>
+    <li><a href="#infrastructure">What We Do</a></li>
     <li><a href="#serve">Who We Serve</a></li>
     <li><a href="#offerings">Offerings</a></li>
     <li><a href="#about">About</a></li>
   </ul>
-  <a href="#cta" class="nav-cta">Request Access</a>
+  <a href="#cta" class="nav-cta">Connect With Us</a>
 </nav>
 
 <!-- HERO -->
@@ -1125,33 +1114,36 @@
   <path fill-rule="evenodd" d="M50,3 L98,107 L77,107 L62,66 L38,66 L23,107 L16,107 L2,90 Z M50,18 L62,60 L38,60 Z" fill="white"/>
 </svg></div>
   <div class="hero-content">
-    <div class="hero-tag">Arcadian Works Pvt Ltd — Est. 2024</div>
+    <div class="hero-tag">Arcadian Works — Est. 2024</div>
     <h1 class="hero-headline">
-      ACCESS<br>IS NO<br>LONGER<br><span class="accent">THE LIMIT.</span>
+      CLARITY<br>OVER<br><span class="accent">NOISE.</span>
     </h1>
     <p class="hero-sub">
-      A compute infrastructure and learning platform built for next-generation entrepreneurs. Powered by 20 RTX 3090 GPUs — the tools, environment, and capability to execute at scale.
+      Intelligence-driven products and platforms to help you navigate uncertainty with confidence and make better decisions.
     </p>
     <div class="hero-actions">
-      <a href="#cta" class="btn-primary">Request Access</a>
+      <a href="#cta" class="btn-primary">Connect With Us</a>
       <a href="#problem" class="btn-ghost">Learn More</a>
     </div>
   </div>
 
-  <div class="gpu-viz">
-    <div class="gpu-grid" id="gpuGrid"></div>
-    <div class="cluster-stats">
-      <div class="cluster-stat">
-        <span class="val" id="statCores">—</span>
-        <span class="lbl">CUDA Cores</span>
-      </div>
-      <div class="cluster-stat">
-        <span class="val" id="statVRAM">—</span>
-        <span class="lbl">Total VRAM</span>
-      </div>
-      <div class="cluster-stat">
-        <span class="val" id="statUtil">—</span>
-        <span class="lbl">Utilization</span>
+  <div class="gpu-viz" id="heroViz">
+    <div class="viz-inner">
+      <div class="viz-label">FOCUS AREAS</div>
+      <div class="viz-grid" id="vizGrid"></div>
+      <div class="cluster-stats">
+        <div class="cluster-stat">
+          <span class="val">Intelligence</span>
+          <span class="lbl">AI & Forecasting</span>
+        </div>
+        <div class="cluster-stat">
+          <span class="val">Innovation</span>
+          <span class="lbl">Products & Platforms</span>
+        </div>
+        <div class="cluster-stat">
+          <span class="val">Insight</span>
+          <span class="lbl">Decisions & Growth</span>
+        </div>
       </div>
     </div>
   </div>
@@ -1167,108 +1159,108 @@
   <div class="section-inner">
     <div class="split-layout">
       <div class="reveal">
-        <div class="section-label">The Problem</div>
-        <h2 class="section-title">THE RULES CHANGED. ACCESS DIDN'T.</h2>
+        <div class="section-label">The Challenge</div>
+        <h2 class="section-title">UNCERTAINTY IS THE ONLY CERTAINTY.</h2>
         <p class="section-body">
-          In a post-COVID world driven by AI, compute, and scalable systems, opportunity is no longer limited by ideas — it's limited by access. Capable entrepreneurs remain on the sidelines not from lack of ambition, but from absence of the right infrastructure.
+          The greatest challenge facing individuals, businesses, and institutions today is not a lack of information. It is knowing what information matters, what signals to trust, and what actions to take.
         </p>
         <p class="section-body" style="margin-top:16px;">
-          The gap between those who have access to powerful tools and those who don't has never been wider. We're here to close it.
+          We live in an era where data is abundant, attention is scarce, and certainty is increasingly difficult to find. Every day, people make decisions about careers, relationships, investments, businesses, education, health, and personal growth with incomplete information and limited visibility into what lies ahead.
         </p>
       </div>
       <div class="problem-stats reveal">
         <div class="stat-box">
-          <div class="stat-number">3×</div>
-          <div class="stat-label">Generation of Founders Behind This Vision</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-number">20</div>
-          <div class="stat-label">RTX 3090 GPUs On-Premise</div>
+          <div class="stat-number">∞</div>
+          <div class="stat-label">Data Generated Every Day</div>
         </div>
         <div class="stat-box">
           <div class="stat-number">AI</div>
-          <div class="stat-label">First Infrastructure Stack</div>
+          <div class="stat-label">Transforming Every Industry</div>
         </div>
         <div class="stat-box">
-          <div class="stat-number">∞</div>
-          <div class="stat-label">Scalable Build Environments</div>
+          <div class="stat-number">1</div>
+          <div class="stat-label">Clear Decision Matters Most</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Shortcuts to Real Understanding</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- INFRASTRUCTURE -->
+<!-- WHAT WE DO -->
 <section id="infrastructure">
   <div class="section-inner">
     <div class="infra-header reveal">
       <div>
-        <div class="section-label">Infrastructure</div>
-        <h2 class="section-title">RAW<br>COMPUTE<br>POWER.</h2>
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">INTELLIGENCE<br>INTO<br>ACTION.</h2>
       </div>
       <div class="total-compute">
-        <div class="tc-val">480 GB</div>
-        <div class="tc-label">Total VRAM Across Cluster</div>
-        <div class="tc-val" style="margin-top:16px; font-size:28px;">~1,420 TFLOPS</div>
-        <div class="tc-label">FP32 Compute Capacity</div>
+        <div class="tc-val" style="font-size:32px;">Clarity</div>
+        <div class="tc-label">Through Intelligence</div>
+        <div class="tc-val" style="margin-top:16px; font-size:28px;">Insight</div>
+        <div class="tc-label">Through Innovation</div>
       </div>
     </div>
 
     <table class="spec-table reveal">
       <thead>
         <tr>
-          <th>Component</th>
-          <th>Specification</th>
-          <th>Per Unit</th>
-          <th>Cluster Total</th>
+          <th>Domain</th>
+          <th>Focus</th>
+          <th>Approach</th>
+          <th>Outcome</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>GPU Model</td>
-          <td>NVIDIA RTX 3090</td>
-          <td>—</td>
-          <td class="spec-val">20 Units</td>
+          <td>Consumer Technologies</td>
+          <td>Products people use every day</td>
+          <td>Human-centered design</td>
+          <td class="spec-val">Better experiences</td>
         </tr>
         <tr>
-          <td>VRAM</td>
-          <td>GDDR6X</td>
-          <td>24 GB</td>
-          <td class="spec-val">480 GB</td>
+          <td>Artificial Intelligence</td>
+          <td>Intelligent systems & tools</td>
+          <td>Context-aware, augmenting human potential</td>
+          <td class="spec-val">Smarter decisions</td>
         </tr>
         <tr>
-          <td>CUDA Cores</td>
-          <td>Ampere Architecture</td>
-          <td>10,496</td>
-          <td class="spec-val">209,920</td>
+          <td>Forecasting</td>
+          <td>Understanding what lies ahead</td>
+          <td>Pattern recognition & signal filtering</td>
+          <td class="spec-val">Preparedness</td>
         </tr>
         <tr>
-          <td>Memory Bandwidth</td>
-          <td>936 GB/s per unit</td>
-          <td>936 GB/s</td>
-          <td class="spec-val">18,720 GB/s</td>
+          <td>Digital Experiences</td>
+          <td>Platforms that engage & enable</td>
+          <td>Seamless, intuitive interfaces</td>
+          <td class="spec-val">Meaningful engagement</td>
         </tr>
         <tr>
-          <td>Tensor Cores</td>
-          <td>3rd Gen — AI Workloads</td>
-          <td>328</td>
-          <td class="spec-val">6,560</td>
+          <td>Education</td>
+          <td>Learning by doing</td>
+          <td>Practical, real-world environments</td>
+          <td class="spec-val">Applied knowledge</td>
         </tr>
         <tr>
-          <td>FP32 Performance</td>
-          <td>Single Precision</td>
-          <td>~35.6 TFLOPS</td>
-          <td class="spec-val">~712 TFLOPS</td>
+          <td>Media</td>
+          <td>Content that informs & inspires</td>
+          <td>Research-driven storytelling</td>
+          <td class="spec-val">Informed audiences</td>
         </tr>
         <tr>
-          <td>NVLink Support</td>
-          <td>PCIe + NVLink Bridge</td>
-          <td>Enabled</td>
-          <td class="spec-val">High-Speed Interconnect</td>
+          <td>Emerging Technologies</td>
+          <td>Exploring the frontier</td>
+          <td>Responsible experimentation</td>
+          <td class="spec-val">Future-ready solutions</td>
         </tr>
         <tr>
-          <td>Use Cases</td>
-          <td colspan="3" style="color:var(--muted);">LLM Fine-tuning · Diffusion Models · ML Training · Rendering · Simulation · Data Processing</td>
+          <td>Our Method</td>
+          <td colspan="3" style="color:var(--muted);">Context · Patterns · Possibilities · Connections — Transforming information into insight, and insight into action.</td>
         </tr>
       </tbody>
     </table>
@@ -1280,48 +1272,48 @@
   <div class="section-inner">
     <div class="reveal">
       <div class="section-label">Who We Serve</div>
-      <h2 class="section-title">BUILT FOR<br>BUILDERS.</h2>
+      <h2 class="section-title">FOR THOSE WHO<br>SEEK CLARITY.</h2>
       <p class="section-body">
-        Whether you're fine-tuning a model, training a startup, or building the next generation of software — Arcadian Works is the environment where execution happens.
+        Whether you're navigating career decisions, building a business, investing in the future, or simply trying to understand what matters — Arcadian Works is here to help you decide with confidence.
       </p>
     </div>
 
     <div class="cards-grid">
       <div class="card reveal">
-        <div class="card-icon">⚡</div>
-        <div class="card-title">AI Developers & Researchers</div>
-        <div class="card-body">Access dedicated GPU compute for model training, fine-tuning, and inference. No cloud rate surprises — just raw, on-premise power available on demand.</div>
-        <div class="card-tag">GPU Compute Access</div>
+        <div class="card-icon">💼</div>
+        <div class="card-title">Decision-Makers</div>
+        <div class="card-body">Leaders and professionals who need clarity in complex environments. Navigate strategic choices with intelligence-driven insights and contextual understanding.</div>
+        <div class="card-tag">Intelligence</div>
       </div>
       <div class="card reveal">
         <div class="card-icon">🚀</div>
-        <div class="card-title">Startup Founders</div>
-        <div class="card-body">Move from idea to prototype to scale without the overhead. Arcadian Works provides the infrastructure stack so you can focus entirely on building your product.</div>
-        <div class="card-tag">Build Environments</div>
+        <div class="card-title">Entrepreneurs & Builders</div>
+        <div class="card-body">Those building the next generation of products and companies. Access the tools, platforms, and insights to move from idea to execution with confidence.</div>
+        <div class="card-tag">Innovation</div>
       </div>
       <div class="card reveal">
         <div class="card-icon">🎓</div>
-        <div class="card-title">New-Age Learners</div>
-        <div class="card-body">Real-world execution environments, not theory classrooms. Learn AI, systems design, and entrepreneurship by actually doing it — with the same tools the best builders use.</div>
-        <div class="card-tag">Learning Ecosystem</div>
+        <div class="card-title">Learners & Explorers</div>
+        <div class="card-body">Individuals committed to continuous growth. Learn through practical experiences, real-world applications, and platforms designed for understanding, not just information.</div>
+        <div class="card-tag">Education</div>
       </div>
       <div class="card reveal">
-        <div class="card-icon">🏗️</div>
-        <div class="card-title">Product Teams</div>
-        <div class="card-body">Teams needing burst compute for training runs, rendering, data processing or model deployment can plug directly into the Arcadian Works cluster.</div>
-        <div class="card-tag">Burst Workloads</div>
+        <div class="card-icon">🏢</div>
+        <div class="card-title">Organizations</div>
+        <div class="card-body">Businesses and institutions seeking to navigate uncertainty, identify opportunities, and make better decisions through intelligence and innovation.</div>
+        <div class="card-tag">Enterprise</div>
       </div>
       <div class="card reveal">
-        <div class="card-icon">🎨</div>
-        <div class="card-title">Creative Technologists</div>
-        <div class="card-body">Run generative AI workflows, image synthesis, video rendering, and creative ML pipelines on enterprise-grade GPU infrastructure at accessible price points.</div>
-        <div class="card-tag">Generative AI</div>
+        <div class="card-icon">🔮</div>
+        <div class="card-title">Forecasters & Analysts</div>
+        <div class="card-body">Those who look ahead. Use our platforms to understand patterns, recognize possibilities before they become realities, and see connections where others see noise.</div>
+        <div class="card-tag">Forecasting</div>
       </div>
       <div class="card reveal">
         <div class="card-icon">🌐</div>
-        <div class="card-title">Enterprises & Agencies</div>
-        <div class="card-body">On-premise compute partnerships for organisations that need private, high-throughput AI infrastructure without vendor lock-in or data exposure risks.</div>
-        <div class="card-tag">Private Compute</div>
+        <div class="card-title">The Curious</div>
+        <div class="card-body">Anyone who questions assumptions and explores new possibilities. If you believe the future can be understood more clearly, you're one of us.</div>
+        <div class="card-tag">Community</div>
       </div>
     </div>
   </div>
@@ -1334,7 +1326,7 @@
       <div class="section-label">Our Offerings</div>
       <h2 class="section-title">WE'RE JUST<br>GETTING<br>STARTED.</h2>
       <p class="section-body">
-        Built on Arcadian infrastructure. Shipped for the real world. Our first product is live — many more are on the way.
+        Intelligence-driven products built for the real world. Our first offering is live — many more are on the way as the ecosystem expands.
       </p>
     </div>
 
@@ -1349,7 +1341,7 @@
         </div>
         <div class="offering-name">AstroAi4u</div>
         <div class="offering-url">www.AstroAi4u.com</div>
-        <p class="offering-desc">Our first product — built and powered on Arcadian compute infrastructure. Visit to explore what's live.</p>
+        <p class="offering-desc">Our first intelligence-driven product — exploring how AI can provide clarity and insight. Visit to experience what's live.</p>
         <div class="offering-arrow">Visit Site →</div>
       </a>
 
@@ -1360,9 +1352,9 @@
           <div class="offering-icon">◈</div>
           <div class="offering-num">02</div>
         </div>
-        <div class="offering-name">TBA</div>
-        <div class="offering-url">Next Drop</div>
-        <p class="offering-desc">Something new is in the works. Stay tuned — we build fast.</p>
+        <div class="offering-name">Intelligence Platform</div>
+        <div class="offering-url">In Development</div>
+        <p class="offering-desc">A new way to transform information into insight. Built on the belief that context matters more than answers alone.</p>
         <div class="offering-lock">&#9723; Locked</div>
       </div>
 
@@ -1373,16 +1365,16 @@
           <div class="offering-icon">⬡</div>
           <div class="offering-num">03</div>
         </div>
-        <div class="offering-name">TBA</div>
+        <div class="offering-name">Future Offerings</div>
         <div class="offering-url">More to Come</div>
-        <p class="offering-desc">The Arcadian ecosystem is expanding. Each product built on the same infrastructure, same intent.</p>
+        <p class="offering-desc">The Arcadian ecosystem is expanding across education, media, forecasting, and emerging technologies. Each product united by the same purpose.</p>
         <div class="offering-lock">&#9723; Locked</div>
       </div>
 
     </div>
 
     <div class="offerings-footer reveal">
-      <span class="mono-tag">// More offerings shipping soon</span>
+      <span class="mono-tag">// An ecosystem of intelligence-driven products</span>
     </div>
   </div>
 </section>
@@ -1393,41 +1385,140 @@
     <div class="split-layout">
       <div class="reveal">
         <div class="section-label">About Arcadian Works</div>
-        <h2 class="section-title">MORE THAN<br>INFRA.</h2>
+        <h2 class="section-title">PURPOSE<br>DRIVEN.</h2>
+
         <p class="section-body">
-          At its core, Arcadian Works is both an infrastructure play and a learning ecosystem. We believe access to high-quality compute and practical environments should not be the privilege of a select few.
+          The future belongs to those who can make better decisions in an increasingly uncertain world.
         </p>
+
         <p class="section-body" style="margin-top:16px;">
-          The future will favor those who can execute with speed and access. Our role is to make sure access is no longer the constraint — for anyone.
+          Arcadian Works was founded on a simple belief: The greatest challenge facing individuals, businesses, and institutions today is not a lack of information. It is knowing what information matters, what signals to trust, and what actions to take.
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          We live in an era where data is abundant, attention is scarce, and certainty is increasingly difficult to find. Every day, people make decisions about careers, relationships, investments, businesses, education, health, and personal growth with incomplete information and limited visibility into what lies ahead.
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          Arcadian Works exists to help bridge that gap.
         </p>
 
         <div class="about-founder">
           <div class="founder-avatar">A</div>
           <div class="founder-info">
-            <div class="name">Third-Generation Entrepreneur</div>
-            <div class="role">Founder — Arcadian Works Pvt Ltd</div>
+            <div class="name">Arcadian Works</div>
+            <div class="role">Intelligence. Insight. Innovation.</div>
           </div>
         </div>
       </div>
 
       <div class="reveal">
         <blockquote class="about-quote">
-          "The future will favor those who can <span>execute with speed</span> and access."
+          "We do not believe the future can be predicted with certainty. We do believe it can be <span>understood more clearly.</span>"
         </blockquote>
-        <p class="section-body" style="font-style:italic; margin-top:0;">
-          Equally driven by the founders' own intent to stay relevant in a rapidly evolving landscape — to learn, adapt, and build alongside the next generation, rather than observe from a distance.
+
+        <p class="section-body" style="margin-top:24px;">
+          We are building a new generation of intelligence-driven products, platforms, and experiences designed to help people navigate uncertainty with greater clarity, confidence, and insight.
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          Our work spans consumer technologies, artificial intelligence, forecasting, digital experiences, education, media, and emerging technologies. While these may appear to be different industries, they are united by a common purpose:
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          Helping people understand what matters, recognize opportunities, manage risks, and make better decisions.
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          We believe that intelligence is not simply about answers. It is about context. It is about understanding patterns before they become obvious, recognizing possibilities before they become realities, and seeing connections where others see noise.
+        </p>
+
+        <p class="section-body" style="margin-top:16px;">
+          Through our platforms, educational initiatives, research programs, creative studios, and technology ventures, we are exploring new ways to transform information into insight and insight into action.
         </p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- MISSION & VISION -->
+<section id="mission" style="background: var(--deep);">
+  <div class="section-inner">
+    <div class="split-layout">
+      <div class="reveal">
+        <div class="section-label">Our Mission</div>
+        <h2 class="section-title">WHAT WE<br>EXIST TO DO.</h2>
+        <p class="section-body">
+          To help individuals and organizations make better decisions through intelligence, insight, and innovation.
+        </p>
+      </div>
+      <div class="reveal">
+        <div class="section-label">Our Vision</div>
+        <h2 class="section-title">WHERE WE<br>ARE HEADED.</h2>
+        <p class="section-body">
+          To become a global intelligence and innovation company that empowers people to navigate uncertainty, discover opportunity, and build a better future.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE STAND FOR -->
+<section id="values" style="background: var(--black);">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-label">What We Stand For</div>
+      <h2 class="section-title">OUR<br>PRINCIPLES.</h2>
+    </div>
+    <div class="cards-grid" style="margin-top: 40px;">
+      <div class="card reveal">
+        <div class="card-icon">🔍</div>
+        <div class="card-title">Curiosity</div>
+        <div class="card-body">The willingness to question assumptions and explore new possibilities.</div>
+        <div class="card-tag">Explore</div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">✧</div>
+        <div class="card-title">Clarity</div>
+        <div class="card-body">Turning complexity into understanding.</div>
+        <div class="card-tag">Simplify</div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">⚡</div>
+        <div class="card-title">Innovation</div>
+        <div class="card-body">Building solutions that challenge conventional thinking.</div>
+        <div class="card-tag">Create</div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">◆</div>
+        <div class="card-title">Integrity</div>
+        <div class="card-body">Maintaining trust, transparency, and responsibility in everything we create.</div>
+        <div class="card-tag">Trust</div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">◈</div>
+        <div class="card-title">Human-Centered Intelligence</div>
+        <div class="card-body">Using technology to augment human potential, not replace it.</div>
+        <div class="card-tag">Empower</div>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top: 60px; text-align: center;">
+      <p class="section-body" style="max-width: 700px; margin: 0 auto; font-style: italic;">
+        The future will always contain uncertainty. Our purpose is to help people face it with greater confidence.
+      </p>
+      <p style="margin-top: 16px; font-family: var(--display); font-size: clamp(36px, 4vw, 54px); line-height: 1.1; color: var(--green);">
+        Welcome to Arcadian Works.
+      </p>
+    </div>
+  </div>
+</section>
+
 <!-- CTA -->
 <section id="cta">
-  <div class="cta-label">Request Access</div>
-  <h2 class="cta-title">READY TO<br>BUILD?</h2>
-  <p class="cta-sub">Join the waitlist for access to Arcadian's compute cluster, build environments, and learning ecosystem.</p>
-  <button type="button" class="cta-btn" id="openModal">Get Early Access →</button>
+  <div class="cta-label">Get In Touch</div>
+  <h2 class="cta-title">NAVIGATE<br>FORWARD.</h2>
+  <p class="cta-sub">Join us in building a future where clarity replaces confusion, and insight drives every decision.</p>
+  <button type="button" class="cta-btn" id="openModal">Connect With Us →</button>
 </section>
 
 <!-- FOOTER -->
@@ -1441,14 +1532,14 @@
   </svg>
 </div>
   <ul class="footer-links">
-    <li><a href="#problem">The Problem</a></li>
-    <li><a href="#infrastructure">Infrastructure</a></li>
+    <li><a href="#problem">The Challenge</a></li>
+    <li><a href="#infrastructure">What We Do</a></li>
     <li><a href="#serve">Who We Serve</a></li>
     <li><a href="#offerings">Offerings</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="mailto:hello@arcadianworks.com">Contact</a></li>
   </ul>
-  <div class="footer-copy"> 2024 Arcadian Works Pvt Ltd</div>
+  <div class="footer-copy"> 2024 Arcadian Works</div>
 </footer>
 
 <!-- MODAL FORM -->
@@ -1456,8 +1547,8 @@
   <div class="modal">
     <button type="button" class="modal-close" id="closeModal">×</button>
     <div class="modal-header">
-      <div class="modal-title">REQUEST ACCESS</div>
-      <div class="modal-subtitle">Arcadian Works Compute Cluster</div>
+      <div class="modal-title">CONNECT WITH US</div>
+      <div class="modal-subtitle">Arcadian Works</div>
     </div>
     <div class="modal-body">
       <form id="accessForm">
@@ -1470,29 +1561,28 @@
           <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required>
         </div>
         <div class="form-group">
-          <label class="form-label" for="cardsNeeded">Number of GPUs Needed</label>
-          <select id="cardsNeeded" name="cardsNeeded" class="form-select" required>
-            <option value="" disabled selected>Select number of GPUs</option>
-            <option value="1">1 GPU</option>
-            <option value="2">2 GPUs</option>
-            <option value="4">4 GPUs</option>
-            <option value="8">8 GPUs</option>
-            <option value="16">16 GPUs</option>
-            <option value="20">20 GPUs (Full Cluster)</option>
-            <option value="other">Other / Not Sure</option>
+          <label class="form-label" for="interestArea">Area of Interest</label>
+          <select id="interestArea" name="interestArea" class="form-select" required>
+            <option value="" disabled selected>Select an area</option>
+            <option value="products">Products & Platforms</option>
+            <option value="intelligence">AI & Intelligence</option>
+            <option value="forecasting">Forecasting & Analysis</option>
+            <option value="education">Education & Learning</option>
+            <option value="partnerships">Partnerships</option>
+            <option value="general">General Inquiry</option>
           </select>
         </div>
         <div class="form-group">
-          <label class="form-label" for="projectDesc">Project Description</label>
-          <textarea id="projectDesc" name="projectDesc" class="form-textarea" placeholder="Tell us about your project, use case, and what you're building..." required></textarea>
+          <label class="form-label" for="projectDesc">Message</label>
+          <textarea id="projectDesc" name="projectDesc" class="form-textarea" placeholder="Tell us about yourself, what you're working on, or how we can help..." required></textarea>
         </div>
-        <button type="submit" class="form-submit">Submit Request →</button>
+        <button type="submit" class="form-submit">Send Message →</button>
       </form>
       <div class="form-success" id="formSuccess" style="display: none;">
         <div class="form-success-icon">✓</div>
-        <div class="form-success-title">REQUEST RECEIVED</div>
+        <div class="form-success-title">MESSAGE RECEIVED</div>
         <div class="form-success-message">
-          Thank you for your interest. Our team will review your request and reach out within 24-48 hours.
+          Thank you for reaching out. Our team will get back to you within 24-48 hours.
         </div>
       </div>
     </div>
@@ -1500,43 +1590,30 @@
 </div>
 
 <script>
-  // GPU Grid
-  const grid = document.getElementById('gpuGrid');
-  const loads = [92,87,95,78,88,91,84,96,73,89,93,81,97,85,90,76,88,94,82,91];
-  loads.forEach((load, i) => {
-    const node = document.createElement('div');
-    node.className = 'gpu-node' + (i === 17 ? ' offline' : '');
-    node.innerHTML = `<div class="node-id">GPU-${String(i+1).padStart(2,'0')}</div><div class="load-bar" style="width:0%"></div>`;
-    grid.appendChild(node);
-    setTimeout(() => {
-      node.querySelector('.load-bar').style.width = load + '%';
-    }, 200 + i * 80);
-  });
-
-  // Animate cluster stats
-  setTimeout(() => {
-    animateCount('statCores', 0, 209920, 1500, v => v.toLocaleString());
-    animateCount('statVRAM', 0, 480, 1200, v => v + ' GB');
-    animateCount('statUtil', 0, 87, 1000, v => v + '%');
-  }, 1200);
-
-  function animateCount(id, from, to, dur, fmt) {
-    const el = document.getElementById(id);
-    const start = performance.now();
-    function tick(now) {
-      const p = Math.min((now - start) / dur, 1);
-      const ease = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(Math.round(from + (to - from) * ease));
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
+  // Focus Areas Grid
+  const vizGrid = document.getElementById('vizGrid');
+  if (vizGrid) {
+    const areas = ['AI', 'EDU', 'MEDIA', 'TECH', 'VISION', 'DATA', 'DESIGN', 'BUILD'];
+    areas.forEach((area, i) => {
+      const node = document.createElement('div');
+      node.className = 'viz-node';
+      node.innerHTML = `<span class="node-icon">${area}</span>`;
+      vizGrid.appendChild(node);
+      setTimeout(() => {
+        node.style.borderColor = 'var(--green)';
+      }, 200 + i * 100);
+      setTimeout(() => {
+        node.style.borderColor = 'rgba(0,255,135,0.2)';
+      }, 400 + i * 100);
+    });
   }
 
   // Ticker
   const items = [
-    '20 RTX 3090', 'GPU Compute Access', '480 GB VRAM', 'AI Infrastructure',
-    'Fine-Tune LLMs', 'Build & Scale', 'On-Premise Cluster', 'Arcadian Works Pvt Ltd',
-    '209,920 CUDA Cores', 'Real-World Execution', 'Access For All Builders', 'Compute Now'
+    'Intelligence-Driven', 'Navigate Uncertainty', 'Human-Centered AI',
+    'Insight Into Action', 'Better Decisions', 'Arcadian Works',
+    'Clarity Through Innovation', 'Pattern Recognition', 'Future-Ready',
+    'Context Over Answers', 'Discover Opportunity', 'Build With Confidence'
   ];
   const ticker = document.getElementById('tickerInner');
   const full = [...items, ...items].map(t =>
@@ -1555,14 +1632,6 @@
     });
   }, { threshold: 0.1 });
   reveals.forEach(el => obs.observe(el));
-
-  // Randomize GPU loads periodically
-  setInterval(() => {
-    document.querySelectorAll('.gpu-node:not(.offline) .load-bar').forEach(bar => {
-      const newLoad = 70 + Math.random() * 28;
-      bar.style.width = newLoad + '%';
-    });
-  }, 3000);
 
   // Modal functionality
   const modalOverlay = document.getElementById('modalOverlay');
@@ -1609,7 +1678,7 @@
     const formData = {
       fullName: document.getElementById('fullName').value,
       email: document.getElementById('email').value,
-      cardsNeeded: document.getElementById('cardsNeeded').value,
+      interestArea: document.getElementById('interestArea').value,
       projectDesc: document.getElementById('projectDesc').value,
       submittedAt: new Date().toISOString()
     };
@@ -1624,7 +1693,7 @@
       accessForm.style.display = 'none';
       formSuccess.style.display = 'block';
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit Request →';
+      submitBtn.textContent = 'Send Message →';
     }, 1000);
   });
 </script>
