@@ -20,7 +20,7 @@
 
 ## Product
 
-- **AstroAi4u** (https://www.astroai4u.com): Arcadian Works' AI astrology product.
+- **AstroAi4u** (https://www.astroai4u.com): Arcadian Works' AI astrology app for iPhone, Android and web ([App Store](https://apps.apple.com/in/app/astroai4u/id6823579715)). Enter birth details once for personal daily guidance, Western birth chart and North Indian Lagna Kundli, tarot, Chaldean numerology, palm, face and coffee-cup readings, Vastu, and Hope, an AI astrologer you can chat with.
 
 ## Links
 
