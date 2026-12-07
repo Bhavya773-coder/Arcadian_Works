@@ -1,0 +1,28 @@
+# Arcadian Works
+
+> Arcadian Works (arcadianworks.com) is a technology company from India that builds the systems behind a business's work: end-to-end workflow automation, engineering design automation, 2D sketch to VR walkthrough videos, websites, mobile apps, custom automations, WhatsApp Business automation, and online SSH access to compute servers for AI tasks and model training. It also builds its own product, AstroAi4u. Contact: hello@arcadianworks.com.
+
+## Services
+
+- **Workflow automation**: turns processes that run on calls, spreadsheets and follow-ups into one connected system — requests captured once, rule-based routing, generated documents and approvals, live job tracking, scheduled reports and billing data.
+- **Design automation**: parametric engineering design. Enter dimensions, loads, materials and options; get consistent drawings, dimensions and bills of material without redrawing each variant.
+- **2D sketch → VR walkthrough**: a hand sketch, PDF or CAD floor plan becomes a 3D model with finishes, furniture and lighting, delivered as a VR walkthrough video and stills.
+- **Websites**: company sites and web platforms with logins, dashboards and payments.
+- **Mobile apps**: Android and iOS apps from design to store release and support.
+- **Custom automations**: connecting the tools a business already uses and removing repetitive work.
+- **WhatsApp automation**: custom WhatsApp Business automation for enquiries, bookings, order and payment updates, reminders, catalogues and hand-off to a human.
+- **AI compute over SSH**: ready-to-use servers reachable over SSH for training and fine-tuning models, inference and experiments.
+
+## Client work
+
+- **Arvind Port Infra** (arvindportinfra.com): full workflow automation for a port-services group.
+- **Arcadia Engineering** (arcadiaengineering.in): design automation, including the 3D model of a 12 m³ hydraulic grab generated from the general-arrangement drawing.
+
+## Product
+
+- **AstroAi4u** (https://www.astroai4u.com): Arcadian Works' AI astrology product.
+
+## Links
+
+- [Home page](https://arcadianworks.com/): all services, case studies and FAQ
+- [Contact](mailto:hello@arcadianworks.com)
